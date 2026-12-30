@@ -54,8 +54,7 @@ export const experience: Experience[] = [
 export const projects: Project[] = [
   {
     name: "TFT game theory",
-    description:
-      "AI-suggested comp changes that could've helped you place #1 instead of #2",
+    description: "ML solver for a strategy-based game",
     href: "https://tft-gametheory.vercel.app/",
   },
   {
